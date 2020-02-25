@@ -24,7 +24,7 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 4. Crear pantalla menu. (4 hores)
 5. Botons amb els diferens enllaços o consultes per la API. (3 hores)
 6. Crear pantalla noticies, rebra diferentes events. (2 hores)
-7. Crear pantalla de informació personal. (2 hores)
+7. Crear pantalla de informació personal on podra modificar unicament la contrasenya. (2 hores)
 8. Crear pantalla calendario (Google Calendar). (4 hores) 
 9. Crear pantalla chat. (6 hores)
 10. Crear pantalla ajustes. (3 hores)
