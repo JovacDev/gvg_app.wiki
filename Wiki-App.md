@@ -30,5 +30,19 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 10. Crear pantalla ajustes. (3 hores)
 11. Crear ubicacion mapa tareas (Google Maps). (10 hores) 
 
+# Api
+1. Crear Api.
+2. Crear servicios para la conexion a Heroku
+3. Crear conexiones Request i Response
+
+# Desktop
+1. Crear interfaces calendari.
+2. Crear interfaces per a events.
+3. Crear interface messatge en el NewsFeed.
+4. Crear interface ver empleado.
+5. Crear eventos.
+6. Crear login per a manager.
+7. Crear exportar excel.
+
 # WireFrames
 https://www.figma.com/file/m7rvMmvkge1C6lfVqZIzqf/Intercruises-App?node-id=0%3A1
