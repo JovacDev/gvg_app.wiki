@@ -29,3 +29,6 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 9. Crear pantalla chat. (6 hores)
 10. Crear pantalla ajustes. (3 hores)
 11. Crear ubicacion mapa tareas (Google Maps). (10 hores) 
+
+# WireFrames
+https://www.figma.com/file/m7rvMmvkge1C6lfVqZIzqf/Intercruises-App?node-id=0%3A1
