@@ -1,13 +1,19 @@
 # Proyecto Intercruises
-Centre: Institut Esteve Terrades i Illa.
-Cicle: Desenvolupament d'aplicacions multiplataforma.
-Inici: 19 de febrer de 2020
-Final: 25 de març de 2020
+- Centre: Institut Esteve Terrades i Illa.
+- Cicle: Desenvolupament d'aplicacions multiplataforma.
+- Inici: 19 de febrer de 2020
+- Final: 25 de març de 2020
 # Moduls professionals implicats
-MP06 Accés a dades.
-MP07 Desenvolupament d'interfíces
-MPDUAL Programació multimèdia i dispositius mòbils.
-MP09 Programació de serveis i processos.
+- MP06 Accés a dades.
+- MP07 Desenvolupament d'interfíces
+- MPDUAL Programació multimèdia i dispositius mòbils.
+- MP09 Programació de serveis i processos.
+
+#Alumnes implicats
+- Adrian Gonzalez Camacho
+- Jonatan Valle Corrales
+- Joan Gomez 
+
 # Descripció
 Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha entre els empleats a l'hora de d'acceptar un treball o de desenvolupar un de ells, a partir d'una App.
 
