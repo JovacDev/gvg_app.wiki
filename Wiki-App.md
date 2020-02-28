@@ -12,7 +12,7 @@
 #Alumnes implicats
 - Adrian Gonzalez Camacho
 - Jonatan Valle Corrales
-- Joan Gomez 
+- Joan Gomez Pasos
 
 # Descripció
 Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha entre els empleats a l'hora de d'acceptar un treball o de desenvolupar un de ells, a partir d'una App.
