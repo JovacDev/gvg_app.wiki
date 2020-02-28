@@ -15,7 +15,7 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 1. Diagrama de base de dades (1 hora)
 2. Crear la base de dades amb les seves collections. (2 hores)
 
-![](https://fotos.subefotos.com/52203af0fa7d4d8ea883177475a9c8e7o.png)
+![](https://fotos.subefotos.com/4d172deb1a361db8d9145c06fd87cfe1o.png)
 
 # App Movil
 1. Crear projecte Cordova amb Materialize. (1 hora)
