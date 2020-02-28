@@ -34,17 +34,24 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 7. Crear pantalla de informació personal on podra modificar unicament la contrasenya. (2 hores)
    - Pantalla on trobarem el nom, cognoms, any de naixament, posicio de treball, etc. En aquesta pantalla tambè estara la
      contrasenya on ser l'unic que es podra cambiar per l'usuari.
+   - Aquestes ofertes el usuari les pot filtrar per rol, es a dir, que un usuari cuiner pot tenir unicament ofertes de 
+     cuiner per la seleccio de filtratge que te agafa, encara que si vols pot veure totes les ofertes que hi ha.
 8. Crear pantalla calendario (Google Calendar). (4 hores) 
    - Implementar la api de Google Calendar per fer una pantalla on surtira tots el events o programació d'horaris
      programada per el supervisor.
 9. Crear pantalla chat. (6 hores)
    - Pantalla on trobarem el xat on tindrem el els xats per poder parlar amb companys de treball per poder tenir una
-     comunicació urgent a l'hora de treballar i tambe amb el nostre supervisor per si te que donar qualsevol indicació
+     comunicació urgent a l'hora de treballar i tambe amb el nostre supervisor per si te que donar qualsevol indicació.
+   - El xat amb admin unicament estara disponible una vegada inscrit a la oferta, per si aquest usuari té algun dubte
+     o si aquest usuari ja es un treballador de la oferta o si aquest usuari te com amic al admin amb anterioritat.
 10. Crear pantalla ajustes. (3 hores)
    - Pantalla on es trobaran totes les opcions per rebre notificacions de diferentes punts de la aplicació.
 11. Crear ubicació mapa tareas (Google Maps). (10 hores) 
    - Mapa on es trobaran els punts de treball on te que anar el treballador aixi sempre s'habra con estar en cada moment
      si es te que moure o qualsevol cosa.
+12. Botó per poder inscriure
+   - Aquest botó tindra la funció per que el usuaris puguin fer una incripció a la oferta exposada en la pantalla noticies 
+     i despres el admin d'aquesta noticia decidira quin d'aquests usuaris necesita per aquesta feina.
 
 # Api
 1. Crear Api.
