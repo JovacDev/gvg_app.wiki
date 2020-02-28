@@ -78,5 +78,9 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 6. Crear login per a manager.
 7. Crear exportar excel.
 
+# Diagrama de desplegament del sistema
+
+![](https://fotos.subefotos.com/f4a2003aac53638b2ebbcc13180e952fo.png)
+
 # WireFrames
 https://www.figma.com/file/m7rvMmvkge1C6lfVqZIzqf/Intercruises-App?node-id=0%3A1
