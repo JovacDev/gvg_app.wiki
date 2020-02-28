@@ -9,7 +9,7 @@
 - MPDUAL Programació multimèdia i dispositius mòbils.
 - MP09 Programació de serveis i processos.
 
-#Alumnes implicats
+# Alumnes implicats
 - Adrian Gonzalez Camacho
 - Jonatan Valle Corrales
 - Joan Gomez Pasos
