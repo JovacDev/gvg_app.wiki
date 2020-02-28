@@ -42,14 +42,19 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
      comunicació urgent a l'hora de treballar i tambe amb el nostre supervisor per si te que donar qualsevol indicació
 10. Crear pantalla ajustes. (3 hores)
    - Pantalla on es trobaran totes les opcions per rebre notificacions de diferentes punts de la aplicació.
-11. Crear ubicacion mapa tareas (Google Maps). (10 hores) 
+11. Crear ubicació mapa tareas (Google Maps). (10 hores) 
    - Mapa on es trobaran els punts de treball on te que anar el treballador aixi sempre s'habra con estar en cada moment
      si es te que moure o qualsevol cosa.
 
 # Api
 1. Crear Api.
-2. Crear servicios para la conexion a Heroku
+   - Crearem una api en Node.js amb funcions de crear, eliminar, editar. On traves de heroku podrem fer els metodes get o
+     post frent a la base de dades allotjada en Mongo Atlas.
+2. Crear serveis per la conexión a Heroku
+   - Crearem serveis amb Node.js on pujarem a Heroku per tenir una comunicació continua amb Mongo Atlas
 3. Crear conexiones Request i Response
+   - Graciés a l'eina de Postman podrem fer diferents request per testejar les conexion de get i post que utilitzarem
+     durant el projecte.
 
 # Desktop
 1. Crear interfaces calendari.
