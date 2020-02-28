@@ -19,16 +19,32 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 
 # App Movil
 1. Crear projecte Cordova amb Materialize. (1 hora)
+   - Fer els ordres pertinents per crear un projecte amb cordova i adjuntar el materialize
 2. Pantalla login. (2 hores)
+   - Fer una pantalla on pots posar el teu usuari i la teva contraseña per poder inicia sessió.
+   - Mirar si hi ha la necesitat de fer un login per el compte de google.
 3. Verificar l'inici de sessió per la API. (5 hores)
+   - Controlar per la API amb peticions que l'inici de sessió es correcte.
 4. Crear pantalla menu. (4 hores)
+   - Pantalla on es trobara tota la navegació de la aplicació. On podras accedir al xat, perfil, calendari, mapa, ofertes.
 5. Botons amb els diferens enllaços o consultes per la API. (3 hores)
+   - Son el bottons que tindra el menu que he especificat abans.
 6. Crear pantalla noticies, rebra diferentes events. (2 hores)
+   - Pantalla on habra noticies diaries de ofertes noves on el treballadors podran veure per subscriure.
 7. Crear pantalla de informació personal on podra modificar unicament la contrasenya. (2 hores)
+   - Pantalla on trobarem el nom, cognoms, any de naixament, posicio de treball, etc. En aquesta pantalla tambè estara la
+     contrasenya on ser l'unic que es podra cambiar per l'usuari.
 8. Crear pantalla calendario (Google Calendar). (4 hores) 
+   - Implementar la api de Google Calendar per fer una pantalla on surtira tots el events o programació d'horaris
+     programada per el supervisor.
 9. Crear pantalla chat. (6 hores)
+   - Pantalla on trobarem el xat on tindrem el els xats per poder parlar amb companys de treball per poder tenir una
+     comunicació urgent a l'hora de treballar i tambe amb el nostre supervisor per si te que donar qualsevol indicació
 10. Crear pantalla ajustes. (3 hores)
+   - Pantalla on es trobaran totes les opcions per rebre notificacions de diferentes punts de la aplicació.
 11. Crear ubicacion mapa tareas (Google Maps). (10 hores) 
+   - Mapa on es trobaran els punts de treball on te que anar el treballador aixi sempre s'habra con estar en cada moment
+     si es te que moure o qualsevol cosa.
 
 # Api
 1. Crear Api.
