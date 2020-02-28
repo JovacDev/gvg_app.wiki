@@ -37,11 +37,11 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
    - Son el bottons que tindra el menu que he especificat abans.
 6. Crear pantalla noticies, rebra diferentes events. (2 hores)
    - Pantalla on habra noticies diaries de ofertes noves on el treballadors podran veure per subscriure.
+   - Aquestes ofertes el usuari les pot filtrar per rol, es a dir, que un usuari cuiner pot tenir unicament ofertes de 
+     cuiner per la seleccio de filtratge que te agafa, encara que si vols pot veure totes les ofertes que hi ha.
 7. Crear pantalla de informació personal on podra modificar unicament la contrasenya. (2 hores)
    - Pantalla on trobarem el nom, cognoms, any de naixament, posicio de treball, etc. En aquesta pantalla tambè estara la
      contrasenya on ser l'unic que es podra cambiar per l'usuari.
-   - Aquestes ofertes el usuari les pot filtrar per rol, es a dir, que un usuari cuiner pot tenir unicament ofertes de 
-     cuiner per la seleccio de filtratge que te agafa, encara que si vols pot veure totes les ofertes que hi ha.
 8. Crear pantalla calendario (Google Calendar). (4 hores) 
    - Implementar la api de Google Calendar per fer una pantalla on surtira tots el events o programació d'horaris
      programada per el supervisor.
