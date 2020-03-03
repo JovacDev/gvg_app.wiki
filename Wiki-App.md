@@ -72,13 +72,14 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 # Desktop
 1. Crear interfaces calendari.
    - Creem una interfaç on els managers puguin organitzar els calendaris dels treballadors: afegir horaris, díes festius etc.
-2. Crear interfaces per a events.
-3. Crear interface messatge en el NewsFeed.
+2. Crear interface messatge en el NewsFeed.
    - Creem una interfaç per a que els managers puguin escriure notícies / es generin automáticament.
-4. Crear interface ver empleado.
-5. Crear eventos.
-6. Crear login per a manager.
+3. Crear interface ver empleado.
+   - Gestió de usuaris, rols, grups etc.
+4. Crear login per a manager.
    - Creem un form amb opció de registrar-se, logejar-se i recuperar la contrasenya si l'usuari l'ha oblidat.
+5. Crear secció de settings.
+   - Secció on podrás ajustar parámetres de l'aplicació tipus: activar/desactivar notificacions.
 
 # Diagrama de desplegament del sistema
 
