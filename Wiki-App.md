@@ -53,33 +53,41 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 10. Crear pantalla ajustes. (3 hores)
    - Pantalla on es trobaran totes les opcions per rebre notificacions de diferentes punts de la aplicació.
 11. Crear ubicació mapa tareas (Google Maps). (10 hores) 
-   - Mapa on es trobaran els punts de treball on te que anar el treballador aixi sempre s'habra con estar en cada moment
-     si es te que moure o qualsevol cosa.
+   - Pantalla on es mostrarà un mapa amb la ubicació de la oferta. Hi haurà una petita finestra amb tota la informació relacionada.
 12. Botó per poder inscriure
    - Aquest botó tindra la funció per que el usuaris puguin fer una incripció a la oferta exposada en la pantalla noticies 
      i despres el admin d'aquesta noticia decidira quin d'aquests usuaris necesita per aquesta feina.
 
 # Api
 1. Crear Api.
-   - Crearem una api en Node.js amb funcions de crear, eliminar, editar. On traves de heroku podrem fer els metodes get o
-     post frent a la base de dades allotjada en Mongo Atlas.
-2. Crear serveis per la conexión a Heroku
-   - Crearem serveis amb Node.js on pujarem a Heroku per tenir una comunicació continua amb Mongo Atlas
+   - Crearem una api en Node.js amb funcions de crear, eliminar, editar. On a través d'Heroku, podrem fer els métodes get o
+     post a la base de dades allotjada en Mongo Atlas.
+2. Crear serveis per la conexió a Heroku
+   - Crearem serveis fent servir Node.js, els pujarem a Heroku per tenir una comunicació continua amb Mongo Atlas
 3. Crear conexiones Request i Response
-   - Graciés a l'eina de Postman podrem fer diferents request per testejar les conexion de get i post que utilitzarem
-     durant el projecte.
-
+   - Crear endpoints per a cada request: insertar, eliminar, modificar i consultar dades. Tenint en compte que cada request té un tipus diferent de métode (POST,GET,PUT).
 # Desktop
-1. Crear interfaces calendari.
-   - Creem una interfaç on els managers puguin organitzar els calendaris dels treballadors: afegir horaris, díes festius etc.
-2. Crear interface messatge en el NewsFeed.
-   - Creem una interfaç per a que els managers puguin escriure notícies / es generin automáticament.
-3. Crear interface ver empleado.
-   - Gestió de usuaris, rols, grups etc.
-4. Crear login per a manager.
-   - Creem un form amb opció de registrar-se, logejar-se i recuperar la contrasenya si l'usuari l'ha oblidat.
-5. Crear secció de settings.
-   - Secció on podrás ajustar parámetres de l'aplicació tipus: activar/desactivar notificacions.
+1. Login:
+   - Fer interficie per a iniciar la sessió, el programa detectarà el rol a partir de l'usuari.
+2. Registres.
+   - Fer interficie de típic formulari per a registrar-te. 
+   - Fer interficie (només per a managers) per validar registres
+3. Perfils.
+   - Fer interficie on es mostri un perfil seleccionat.
+   - Implemetar buscador de perfils amb funcio de filtre per rols.
+4. News Feed.
+   - Fer interficie per a veure i/o publicar notícies. 
+5. Ofertes.
+   - Fer interficie amb les ofertes llistades o al mapa. A les dues es veurà la informació de la oferta en concret.
+   - Possibilitat d'inscripció per al Staff.
+   - Possibilitat d'acceptar o declinar inscripcions per als Managers.
+6. Calendari
+   - Fer interficie per a definir horaris d'indisponibilitat.
+   - Fer interficie de calendari mostrant les feines a las que l'usuari està isncrit i/o a les que es pot inscriure.
+   - Implementar possibilitat de crear events al calendari i publicar horaris (Només managers).
+7. Configuració general  
+   - Fer interficie amb configuració típica com notificacions, ubicació, etc.
+   - Implementar opció de tancar la sessió.
 
 # Diagrama de desplegament del sistema
 
