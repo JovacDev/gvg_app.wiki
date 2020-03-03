@@ -76,11 +76,15 @@ Aquest projecte tracta de millorar tota mena de gestió i relació que hi ha ent
 4. Crear interface ver empleado.
 5. Crear eventos.
 6. Crear login per a manager.
+   - Creem un form amb opció de registrar-se, logejar-se i recuperar la contrasenya si l'usuari l'ha oblidat.
 7. Crear exportar excel.
 
 # Diagrama de desplegament del sistema
 
 ![](https://fotos.subefotos.com/f4a2003aac53638b2ebbcc13180e952fo.png)
 
-# WireFrames
+# WireFrames App
 https://www.figma.com/file/m7rvMmvkge1C6lfVqZIzqf/Intercruises-App?node-id=0%3A1
+
+# WireFrames Desktop
+https://www.figma.com/file/wFK9sE1prrV0acUv417KuZ/Intercruises-Desktop?node-id=0%3A1
