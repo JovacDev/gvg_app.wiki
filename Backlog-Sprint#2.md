@@ -3,7 +3,7 @@
 ## App | Adrian González | 12h
 - Login por api 
 
-##Desktop | Joan Gómez | 12h
+## Desktop | Joan Gómez | 12h
 - Login por api
 - Segunda pantalla ( NewFeed, Menu lateral con acceso a distintos puntos de la aplicación de java)
 
