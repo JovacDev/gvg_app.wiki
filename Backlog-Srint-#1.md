@@ -10,7 +10,7 @@
 
  ## Desktop | Jonathan Valle | 12h
     - Crear API: Crearem una api en Node.js amb funcions de crear, eliminar, editar. On a través d'Heroku, podrem fer els métodes get o post a la base de dades allotjada en Mongo Atlas. (6h) :white_check_mark:
-    - Crear serveis per a la conexió a Heroku: Crearem serveis fent servir Node.js, els pujarem a Heroku per tenir una comunicació continua amb Mongo Atlas. (6h) white_check_mark
+    - Crear serveis per a la conexió a Heroku: Crearem serveis fent servir Node.js, els pujarem a Heroku per tenir una comunicació continua amb Mongo Atlas. (6h) :white_check_mark
  ## Desktop | Joan Gómez | 12h 
     - Crear projecte Cordova amb Materialize: Fer els ordres pertinents per crear un projecte amb cordova i adjuntar el materialize. (2h) :white_check_mark:
     - Pantalla login: Fer una pantalla on pots posar el teu usuari i la teva contraseña per poder inicia sessió. (3h) :white_check_mark:
