@@ -13,6 +13,6 @@
 
 ## API | Jonatan Valle | 12h
 - Crear un token a la API que retornara a l'usuari quan faci login (4)
-- Estructurar la base de datos. (4)
-- Posar dades de probes. (2)
+- Estructurar la base de datos. (4) ✅ 
+- Posar dades de probes. (2) ✅ 
 - Comprobar funcionalitat (2)
