@@ -1,4 +1,4 @@
-# Backlog Sprint2
+# Backlog Sprint3
 
 ## App | Adrian González | 12h
 - NewFeed recollir dades amb la API (4) 
@@ -15,5 +15,6 @@
 ## API / Desktop | Jonatan Valle | 12h
 - Crear metodes API per donar dades a les peticions dels meus companys (4) 
 - Mirar error de transaccions de Desktop (2) 
-- Crear pantalla ajustes Deskptop (2)
+- Crear pantalla ajustos Desktop (2)
+- Enviar peticions dels ajustes a l'API per actualizar la base da dades(2)
 - Comprobar funcionalitat de tots el components (2)
