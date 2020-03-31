@@ -1,7 +1,7 @@
 # Backlog Sprint4
 
 ## API | Adrian González | 12h
-- Securizar la API (8)
+- Securizar la API (8) ✅
 - Encriptar password Data Base (2)
 - Generar rutas noves per les request dels meus companys(2)
 ## APP| Joan Gómez | 12h
