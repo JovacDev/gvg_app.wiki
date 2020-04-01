@@ -5,8 +5,8 @@
 - Encriptar password Data Base (2) ✅ 
 - Generar rutas noves per les request dels meus companys(2) ✅ 
 ## APP | Joan Gómez | 12h
-- Mostrar foto (6)
-- Update de la fitxa perfil (2)
+- Mostrar foto (6) 
+- Update de la fitxa perfil (2) ✅
 - Apuntarse a noves ofertes (4)
 ## Desktop| Jonatan Valle | 12h
 - Modificar disseny formulari (2) ✅ 
