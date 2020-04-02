@@ -12,4 +12,4 @@
 - Modificar disseny formulari (2) ✅ 
 - Update del perfil usuari (2) ✅ 
 - Pantalla crear ofertes (4) ✅ 
-- Veure els treballadors que estan apuntats a les ofertes (4)
+- Veure els treballadors que estan apuntats a les ofertes (4) ❌ 
