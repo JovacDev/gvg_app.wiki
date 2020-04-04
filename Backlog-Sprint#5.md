@@ -6,8 +6,9 @@
 - Pantalla perfil i recuperar informació (6)
 ## API | Joan Gómez | 12h
 - Donar peticions que necessiten els meus companys (4)
-- Donar suport a la part de la APP (8)
+- Donar suport a la part de la APP: Calendari (full calendar cordova) (8)
 ## APP | Jonatan Valle | 12h
-- Veure funcionament notificaciones (6)
-- Cambiar foto de les ofertes (2)
+- Veure funcionament notificaciones (Guardar en BBDD estado notificaciones y recuperarlo mediante API) (4)
+- Fitxa perfil: afegir camp adreça i implementar update i autocompletació amb dades BBDD (2)
+- Cambiar foto de les ofertes amb /getPhoto API (2)
 - Funcionalitat a la configuració (4)
