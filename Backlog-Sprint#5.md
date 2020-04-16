@@ -12,5 +12,5 @@
 - Veure funcionament notificaciones (Guardar en BBDD estado notificaciones y recuperarlo mediante API) (1) ✅ 
 - Calendari (full calendar cordova) (4) ✅ 
 - Fitxa perfil: afegir camp adreça i implementar update i autocompletació amb dades BBDD (1) ✅ 
-- Cambiar foto de les ofertes amb /getPhoto API (2)
+- Cambiar foto de les ofertes amb /getPhoto API (2) ✅ 
 - Funcionalitat a la configuració (4) ✅ 
